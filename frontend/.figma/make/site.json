@@ -1,0 +1,10 @@
+{
+  "description": "Helps company HR, security, and safety teams analyze employee speed violation files, identify policy triggers, and generate clear reports and insights.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
